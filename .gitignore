@@ -1,0 +1,11 @@
+.venv/
+.work/
+.idea/
+__pycache__/
+data/*.sqlite3
+models/
+CSL.zip
+
+/项目说明书.docx
+/docs/四人功能与源码详解.md
+/~$*.docx
